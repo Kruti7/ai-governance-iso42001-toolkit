@@ -24,7 +24,7 @@ Streamlit-based UI, public deployment.
 EU AI Act clause-by-clause mapping), user authentication/multi-tenant
 support, integration with live enterprise systems.
 
-## 3. Intended audience / use case
+## 3. Intended audience/use case
 A compliance analyst, data governance analyst, or AI risk professional at an
 organization deploying AI systems, who needs a fast first-pass assessment of
 where their AI program stands against ISO 42001 before a formal audit.
@@ -34,8 +34,3 @@ where their AI program stands against ISO 42001 before a formal audit.
   and produces a gap report as output
 - Clean, documented code with a task log showing the build process
 - A public GitHub repo with a clear README suitable for a CV/portfolio
-
-## 5. Constraints
-- Built solo, part-time, over an estimated 4–6 week timeline
-- Author is new to Python — architecture favors clarity and incremental
-  learning over premature optimization
